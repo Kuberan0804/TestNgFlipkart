@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="8" passed="8" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-21T00:04:23 IST" name="Suite" finished-at="2025-11-21T00:04:32 IST" duration-ms="8997">
+    <groups>
+      <group name="default">
+        <method signature="mobileShopping.Search(java.lang.String)[pri:0, instance:OnlineShopping.mobileShopping@233795b6]" name="Search" class="OnlineShopping.mobileShopping"/>
+        <method signature="mobileShopping.SomeOtherTest()[pri:0, instance:OnlineShopping.mobileShopping@233795b6]" name="SomeOtherTest" class="OnlineShopping.mobileShopping"/>
+      </group> <!-- default -->
+      <group name="Regression">
+        <method signature="mobileShopping.Login()[pri:0, instance:OnlineShopping.mobileShopping@233795b6]" name="Login" class="OnlineShopping.mobileShopping"/>
+        <method signature="mobileShopping.Mobile()[pri:0, instance:OnlineShopping.mobileShopping@233795b6]" name="Mobile" class="OnlineShopping.mobileShopping"/>
+      </group> <!-- Regression -->
+    </groups>
+    <test started-at="2025-11-21T00:04:23 IST" name="Test" finished-at="2025-11-21T00:04:32 IST" duration-ms="8997">
+      <class name="OnlineShopping.mobileShopping">
+        <test-method is-config="true" signature="browserLaunch()[pri:0, instance:OnlineShopping.mobileShopping@233795b6]" started-at="2025-11-21T00:04:23 IST" name="browserLaunch" finished-at="2025-11-21T00:04:25 IST" duration-ms="2388" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserLaunch -->
+        <test-method is-config="true" signature="startTime()[pri:0, instance:OnlineShopping.mobileShopping@233795b6]" started-at="2025-11-21T00:04:25 IST" name="startTime" finished-at="2025-11-21T00:04:25 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startTime -->
+        <test-method signature="Login()[pri:0, instance:OnlineShopping.mobileShopping@233795b6]" started-at="2025-11-21T00:04:25 IST" name="Login" finished-at="2025-11-21T00:04:29 IST" duration-ms="3562" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method is-config="true" signature="endTime()[pri:0, instance:OnlineShopping.mobileShopping@233795b6]" started-at="2025-11-21T00:04:29 IST" name="endTime" finished-at="2025-11-21T00:04:29 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- endTime -->
+        <test-method is-config="true" signature="startTime()[pri:0, instance:OnlineShopping.mobileShopping@233795b6]" started-at="2025-11-21T00:04:29 IST" name="startTime" finished-at="2025-11-21T00:04:29 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startTime -->
+        <test-method signature="Mobile()[pri:0, instance:OnlineShopping.mobileShopping@233795b6]" started-at="2025-11-21T00:04:29 IST" name="Mobile" finished-at="2025-11-21T00:04:29 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Mobile -->
+        <test-method is-config="true" signature="endTime()[pri:0, instance:OnlineShopping.mobileShopping@233795b6]" started-at="2025-11-21T00:04:29 IST" name="endTime" finished-at="2025-11-21T00:04:29 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- endTime -->
+        <test-method signature="Search(java.lang.String)[pri:0, instance:OnlineShopping.mobileShopping@233795b6]" started-at="2025-11-21T00:04:29 IST" name="Search" data-provider="Mobile" finished-at="2025-11-21T00:04:32 IST" duration-ms="3004" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Iphone]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Search -->
+        <test-method is-config="true" signature="startTime()[pri:0, instance:OnlineShopping.mobileShopping@233795b6]" started-at="2025-11-21T00:04:29 IST" name="startTime" finished-at="2025-11-21T00:04:29 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startTime -->
+        <test-method is-config="true" signature="endTime()[pri:0, instance:OnlineShopping.mobileShopping@233795b6]" started-at="2025-11-21T00:04:32 IST" name="endTime" finished-at="2025-11-21T00:04:32 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- endTime -->
+        <test-method is-config="true" signature="startTime()[pri:0, instance:OnlineShopping.mobileShopping@233795b6]" started-at="2025-11-21T00:04:32 IST" name="startTime" finished-at="2025-11-21T00:04:32 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startTime -->
+        <test-method signature="SomeOtherTest()[pri:0, instance:OnlineShopping.mobileShopping@233795b6]" started-at="2025-11-21T00:04:32 IST" name="SomeOtherTest" finished-at="2025-11-21T00:04:32 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SomeOtherTest -->
+        <test-method is-config="true" signature="endTime()[pri:0, instance:OnlineShopping.mobileShopping@233795b6]" started-at="2025-11-21T00:04:32 IST" name="endTime" finished-at="2025-11-21T00:04:32 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- endTime -->
+        <test-method is-config="true" signature="browserQuit()[pri:0, instance:OnlineShopping.mobileShopping@233795b6]" started-at="2025-11-21T00:04:32 IST" name="browserQuit" finished-at="2025-11-21T00:04:32 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserQuit -->
+      </class> <!-- OnlineShopping.mobileShopping -->
+      <class name="OnlineShopping.tVPurchase">
+        <test-method signature="UPI()[pri:5, instance:OnlineShopping.tVPurchase@9d5509a]" started-at="2025-11-21T00:04:32 IST" name="UPI" finished-at="2025-11-21T00:04:32 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- UPI -->
+        <test-method is-config="true" signature="startTime()[pri:0, instance:OnlineShopping.tVPurchase@9d5509a]" started-at="2025-11-21T00:04:32 IST" name="startTime" finished-at="2025-11-21T00:04:32 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startTime -->
+        <test-method is-config="true" signature="browserLaunch()[pri:0, instance:OnlineShopping.tVPurchase@9d5509a]" started-at="2025-11-21T00:04:32 IST" name="browserLaunch" finished-at="2025-11-21T00:04:32 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserLaunch -->
+        <test-method is-config="true" signature="endTime()[pri:0, instance:OnlineShopping.tVPurchase@9d5509a]" started-at="2025-11-21T00:04:32 IST" name="endTime" finished-at="2025-11-21T00:04:32 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- endTime -->
+        <test-method is-config="true" signature="startTime()[pri:0, instance:OnlineShopping.tVPurchase@9d5509a]" started-at="2025-11-21T00:04:32 IST" name="startTime" finished-at="2025-11-21T00:04:32 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startTime -->
+        <test-method signature="Creditcard()[pri:6, instance:OnlineShopping.tVPurchase@9d5509a]" started-at="2025-11-21T00:04:32 IST" name="Creditcard" finished-at="2025-11-21T00:04:32 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Creditcard -->
+        <test-method is-config="true" signature="endTime()[pri:0, instance:OnlineShopping.tVPurchase@9d5509a]" started-at="2025-11-21T00:04:32 IST" name="endTime" finished-at="2025-11-21T00:04:32 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- endTime -->
+        <test-method signature="COD()[pri:7, instance:OnlineShopping.tVPurchase@9d5509a]" started-at="2025-11-21T00:04:32 IST" name="COD" finished-at="2025-11-21T00:04:32 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- COD -->
+        <test-method is-config="true" signature="startTime()[pri:0, instance:OnlineShopping.tVPurchase@9d5509a]" started-at="2025-11-21T00:04:32 IST" name="startTime" finished-at="2025-11-21T00:04:32 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startTime -->
+        <test-method is-config="true" signature="endTime()[pri:0, instance:OnlineShopping.tVPurchase@9d5509a]" started-at="2025-11-21T00:04:32 IST" name="endTime" finished-at="2025-11-21T00:04:32 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- endTime -->
+        <test-method signature="debitCard()[pri:8, instance:OnlineShopping.tVPurchase@9d5509a]" started-at="2025-11-21T00:04:32 IST" name="debitCard" finished-at="2025-11-21T00:04:32 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- debitCard -->
+        <test-method is-config="true" signature="startTime()[pri:0, instance:OnlineShopping.tVPurchase@9d5509a]" started-at="2025-11-21T00:04:32 IST" name="startTime" finished-at="2025-11-21T00:04:32 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startTime -->
+        <test-method is-config="true" signature="endTime()[pri:0, instance:OnlineShopping.tVPurchase@9d5509a]" started-at="2025-11-21T00:04:32 IST" name="endTime" finished-at="2025-11-21T00:04:32 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- endTime -->
+        <test-method is-config="true" signature="browserQuit()[pri:0, instance:OnlineShopping.tVPurchase@9d5509a]" started-at="2025-11-21T00:04:32 IST" name="browserQuit" finished-at="2025-11-21T00:04:32 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserQuit -->
+      </class> <!-- OnlineShopping.tVPurchase -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
